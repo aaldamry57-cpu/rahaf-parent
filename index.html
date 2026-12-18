@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0284c7">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="رهف — ولي الأمر">
+<title>بوابة ولي الأمر — نظام رهف لإدارة المدارس</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<style>
+  html, body { margin: 0; min-height: 100%; background: #f1f5f9; }
+  body { font-family: Cairo, Tahoma, -apple-system, "Segoe UI", sans-serif; color: #0f172a; }
+  #pp-wait { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-weight: 800; color: #475569; }
+  #pp-wait img { width: 72px; height: 72px; border-radius: 20px; }
+  .rahaf-parent-mode #pp-wait { display: none; }
+</style>
+</head>
+<body>
+<!-- صفحة ولي الأمر المستقلة: يفتحها ولي الأمر من رابط المدرسة (…/?parent=رمز) على أي جوال بلا تثبيت.
+     لا تحتوي بيانات: كل شيء يأتي من خدمة parent-portal في السحابة برمز ولي الأمر وحده. -->
+<div id="pp-wait"><img src="icons/icon-192.png" alt=""><div>نظام رهف لإدارة المدارس</div><div style="font-size:13px">بوابة ولي الأمر…</div></div>
+<script>window.RAHAF_PARENT_ONLY = true;</script>
+<script src="parent-portal.js?v=08a15ffa"></script>
+<noscript>يرجى تفعيل جافاسكربت في المتصفح لعرض صفحة ولي الأمر.</noscript>
+</body>
+</html>
